@@ -1,1 +1,74 @@
-{"books": {}, "pins": [], "config": {"verified_live": {"xmas": "B0HW6GRS3P", "horses": "B0HW5Y3HQV"}}}
+{
+ "books": {},
+ "pins": [
+  {
+   "id": "d-print-birthday",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Dinosaur Birthday Coloring Page for Kids 3-6",
+   "description": "A free printable dinosaur birthday party page with bold, simple lines for little hands. From Dinosaur Friends by Mapleknot: 45 happy dinosaurs, one per sheet, and Pip the squirrel hiding on every page.",
+   "image": "drop/pins/d-print-birthday.png",
+   "printable": "drop/printables/d-print-birthday.pdf"
+  },
+  {
+   "id": "d-print-triceratops",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Triceratops Coloring Page for Kids 3-6",
+   "description": "A free printable triceratops page with bold, simple lines for little hands. From Dinosaur Friends by Mapleknot: 45 happy dinosaurs, one per sheet, and Pip the squirrel hiding on every page.",
+   "image": "drop/pins/d-print-triceratops.png",
+   "printable": "drop/printables/d-print-triceratops.pdf"
+  },
+  {
+   "id": "d-findpip-volcano",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Dinosaur Volcano Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on this volcano scene before coloring?",
+   "image": "drop/pins/d-findpip-volcano.png",
+   "printable": "drop/printables/d-findpip-volcano.pdf"
+  },
+  {
+   "id": "h-print-pinto",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Pinto Horse Coloring Page for Kids",
+   "description": "A free printable pinto horse page with big shapes and medium-thick lines. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "image": "drop/pins/h-print-pinto.png",
+   "printable": "drop/printables/h-print-pinto.pdf"
+  },
+  {
+   "id": "h-findpip-carousel",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Find Pip the Squirrel! Horse Carousel Coloring Page",
+   "description": "Pip the squirrel hides on every page of Horse Meadow by Mapleknot. Can you spot Pip on this carousel horse scene before you color it in?",
+   "image": "drop/pins/h-findpip-carousel.png",
+   "printable": "drop/printables/h-findpip-carousel.pdf"
+  },
+  {
+   "id": "x-print-cocoa",
+   "book": "xmas",
+   "kind": "printable",
+   "title": "Free Christmas Hot Cocoa Coloring Page for Kids",
+   "description": "A free printable cozy hot cocoa page for Christmas. From Santa's Secret Christmas Adventure by Mapleknot, with Pip the squirrel hiding on every page.",
+   "image": "drop/pins/x-print-cocoa.png",
+   "printable": "drop/printables/x-print-cocoa.pdf"
+  },
+  {
+   "id": "x-findpip-sled",
+   "book": "xmas",
+   "kind": "findpip",
+   "title": "Find Pip! Christmas Sledding Coloring Page for Kids",
+   "description": "Pip the squirrel hides on every page of Santa's Secret Christmas Adventure by Mapleknot. Can you spot Pip on this sledding page?",
+   "image": "drop/pins/x-findpip-sled.png",
+   "printable": "drop/printables/x-findpip-sled.pdf"
+  }
+ ],
+ "config": {
+  "verified_live": {
+   "xmas": "B0HW6GRS3P",
+   "horses": "B0HW5Y3HQV"
+  }
+ }
+}
