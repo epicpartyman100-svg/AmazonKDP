@@ -432,6 +432,60 @@
    "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Santa's Secret Christmas Adventure by Mapleknot. Can your little one spot Pip on the candy cane page before coloring?",
    "image": "drop/pins/x-findpip-candycane.png",
    "printable": "drop/printables/x-findpip-candycane.pdf"
+  },
+  {
+   "id": "d-print-allo",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Allosaurus Coloring Page for Kids",
+   "description": "A free printable allosaurus coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "image": "drop/pins/d-print-allo.png",
+   "printable": "drop/printables/d-print-allo.pdf"
+  },
+  {
+   "id": "d-findpip-bracio",
+   "book": "dinos",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Brachiosaurus Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Dinosaur Friends by Mapleknot. Can your little one spot Pip on the brachiosaurus page before coloring?",
+   "image": "drop/pins/d-findpip-bracio.png",
+   "printable": "drop/printables/d-findpip-bracio.pdf"
+  },
+  {
+   "id": "d-print-dilo",
+   "book": "dinos",
+   "kind": "printable",
+   "title": "Free Dilophosaurus Coloring Page for Kids",
+   "description": "A free printable dilophosaurus coloring page with bold, easy lines for little hands. From Dinosaur Friends by Mapleknot, with Pip the squirrel hiding on every page.",
+   "image": "drop/pins/d-print-dilo.png",
+   "printable": "drop/printables/d-print-dilo.pdf"
+  },
+  {
+   "id": "h-findpip-morgan",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Morgan Horse Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the morgan horse page before coloring?",
+   "image": "drop/pins/h-findpip-morgan.png",
+   "printable": "drop/printables/h-findpip-morgan.pdf"
+  },
+  {
+   "id": "h-print-icelandic",
+   "book": "horses",
+   "kind": "printable",
+   "title": "Free Icelandic Horse Coloring Page for Kids",
+   "description": "A free printable icelandic horse coloring page with bold, easy lines for little hands. From Horse Meadow by Mapleknot, with Pip the squirrel hiding on every page.",
+   "image": "drop/pins/h-print-icelandic.png",
+   "printable": "drop/printables/h-print-icelandic.pdf"
+  },
+  {
+   "id": "h-findpip-lipizzaner",
+   "book": "horses",
+   "kind": "findpip",
+   "title": "Can You Find Pip the Squirrel? Lipizzaner Page",
+   "description": "A friendly find-the-squirrel challenge: Pip hides on every page of Horse Meadow by Mapleknot. Can your little one spot Pip on the lipizzaner page before coloring?",
+   "image": "drop/pins/h-findpip-lipizzaner.png",
+   "printable": "drop/printables/h-findpip-lipizzaner.pdf"
   }
  ],
  "config": {
